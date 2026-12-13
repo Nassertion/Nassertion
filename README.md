@@ -62,7 +62,7 @@ Includes tests for async race conditions in search and pagination.
 - B.Sc. Information Technology, University of Science and Technology (2025)
 - Elected class representative for ~45 students; organized a field visit to Jisr and ran two student events with 500+ attendees combined.
 
----
+--- 
 
 ### 📬 Connect With Me
 
