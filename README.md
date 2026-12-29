@@ -44,7 +44,7 @@ I care most about the challenges that come with real-world apps: async race cond
 - Added pagination, refined payment status handling, and fixed recurring UI/layout bugs to improve stability.
 
 ---
-
+ 
 ### 📌 Featured Project
 
 **🛒 [Qitai — Automotive Spare Parts E-Commerce](https://github.com/Nassertion/qitai)**
